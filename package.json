@@ -1,0 +1,25 @@
+{
+  "name": "backstop-mcp-connector",
+  "version": "1.0.0",
+  "description": "MCP server for Backstop CRM integration with mock data",
+  "type": "module",
+  "main": "server.py",
+  "scripts": {
+    "start": "python server.py"
+  },
+  "mcp": {
+    "server": {
+      "command": "python",
+      "args": ["server.py"]
+    }
+  },
+  "keywords": [
+    "mcp",
+    "backstop",
+    "crm",
+    "chatgpt"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+

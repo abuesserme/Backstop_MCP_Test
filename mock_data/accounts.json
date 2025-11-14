@@ -1,0 +1,69 @@
+{
+  "accounts": [
+    {
+      "id": "ACC001",
+      "name": "TechVentures Partners",
+      "type": "Investor",
+      "description": "Leading venture capital firm focused on early-stage technology companies",
+      "industry": "Venture Capital",
+      "aum": 500000000,
+      "founded": "2015",
+      "location": "San Francisco, CA",
+      "website": "https://techventures.example.com",
+      "status": "active",
+      "last_contact": "2024-11-10"
+    },
+    {
+      "id": "ACC002",
+      "name": "InnovateCorp",
+      "type": "Portfolio Company",
+      "description": "AI-powered analytics platform for enterprise customers",
+      "industry": "Software",
+      "valuation": 75000000,
+      "founded": "2018",
+      "location": "Boston, MA",
+      "website": "https://innovatecorp.example.com",
+      "status": "active",
+      "last_contact": "2024-11-08"
+    },
+    {
+      "id": "ACC003",
+      "name": "Global Investment Group",
+      "type": "Limited Partner",
+      "description": "Institutional investor with diverse portfolio across asset classes",
+      "industry": "Investment Management",
+      "aum": 10000000000,
+      "founded": "2005",
+      "location": "New York, NY",
+      "website": "https://globalinvest.example.com",
+      "status": "active",
+      "last_contact": "2024-11-12"
+    },
+    {
+      "id": "ACC004",
+      "name": "HealthTech Innovations",
+      "type": "Portfolio Company",
+      "description": "Digital health platform revolutionizing patient care",
+      "industry": "Healthcare Technology",
+      "valuation": 120000000,
+      "founded": "2017",
+      "location": "Austin, TX",
+      "website": "https://healthtech.example.com",
+      "status": "active",
+      "last_contact": "2024-11-09"
+    },
+    {
+      "id": "ACC005",
+      "name": "Strategic Advisors LLC",
+      "type": "Service Provider",
+      "description": "Financial advisory and consulting services for venture capital",
+      "industry": "Consulting",
+      "founded": "2010",
+      "location": "Chicago, IL",
+      "website": "https://strategicadvisors.example.com",
+      "status": "active",
+      "last_contact": "2024-11-05"
+    }
+  ]
+}
+

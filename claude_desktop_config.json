@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "backstop": {
+      "command": "/Library/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python",
+      "args": ["/Volumes/Data/Work/Backstop MCP/server.py"]
+    }
+  }
+}
+

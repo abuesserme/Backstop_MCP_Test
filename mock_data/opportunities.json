@@ -1,0 +1,79 @@
+{
+  "opportunities": [
+    {
+      "id": "OPP001",
+      "account_id": "ACC002",
+      "name": "InnovateCorp Series B",
+      "type": "Investment",
+      "stage": "due_diligence",
+      "amount": 15000000,
+      "probability": 75,
+      "close_date": "2025-02-15",
+      "status": "due_diligence",
+      "description": "Series B investment round to scale sales and expand product offerings",
+      "lead_investor": "TechVentures Partners",
+      "valuation": 75000000,
+      "created_date": "2024-10-01",
+      "last_updated": "2024-11-08"
+    },
+    {
+      "id": "OPP002",
+      "account_id": "ACC004",
+      "name": "HealthTech Series C",
+      "type": "Investment",
+      "stage": "negotiation",
+      "amount": 25000000,
+      "probability": 60,
+      "close_date": "2025-03-30",
+      "status": "negotiation",
+      "description": "Series C round to expand into new markets and enhance platform capabilities",
+      "lead_investor": "TechVentures Partners",
+      "valuation": 150000000,
+      "created_date": "2024-09-15",
+      "last_updated": "2024-11-09"
+    },
+    {
+      "id": "OPP003",
+      "account_id": "ACC003",
+      "name": "Fund III LP Commitment",
+      "type": "Fundraising",
+      "stage": "negotiation",
+      "amount": 50000000,
+      "probability": 80,
+      "close_date": "2024-12-31",
+      "status": "negotiation",
+      "description": "Limited partner commitment to Fund III targeting $250M total raise",
+      "created_date": "2024-08-01",
+      "last_updated": "2024-11-12"
+    },
+    {
+      "id": "OPP004",
+      "account_id": "ACC001",
+      "name": "Co-Investment in AI Startup",
+      "type": "Co-Investment",
+      "stage": "prospecting",
+      "amount": 5000000,
+      "probability": 40,
+      "close_date": "2025-01-31",
+      "status": "prospecting",
+      "description": "Co-investment opportunity in promising AI infrastructure company",
+      "created_date": "2024-11-01",
+      "last_updated": "2024-11-10"
+    },
+    {
+      "id": "OPP005",
+      "account_id": "ACC002",
+      "name": "Strategic Partnership - Enterprise Deal",
+      "type": "Partnership",
+      "stage": "negotiation",
+      "amount": 2000000,
+      "probability": 70,
+      "close_date": "2024-12-15",
+      "status": "negotiation",
+      "description": "Major enterprise customer partnership deal",
+      "created_date": "2024-10-15",
+      "last_updated": "2024-11-08"
+    }
+  ]
+}
+

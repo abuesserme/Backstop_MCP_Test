@@ -1,0 +1,70 @@
+{
+  "relationships": [
+    {
+      "id": "REL001",
+      "from_account_id": "ACC001",
+      "to_account_id": "ACC002",
+      "type": "portfolio_company",
+      "relationship": "Lead Investor",
+      "investment_date": "2020-06-15",
+      "ownership_percent": 18.5,
+      "board_seat": true,
+      "status": "active",
+      "description": "TechVentures led Series A and participated in Series B"
+    },
+    {
+      "id": "REL002",
+      "from_account_id": "ACC001",
+      "to_account_id": "ACC004",
+      "type": "portfolio_company",
+      "relationship": "Co-Investor",
+      "investment_date": "2021-03-20",
+      "ownership_percent": 12.3,
+      "board_seat": false,
+      "status": "active",
+      "description": "Participated in Series B round"
+    },
+    {
+      "id": "REL003",
+      "from_account_id": "ACC003",
+      "to_account_id": "ACC001",
+      "type": "investor",
+      "relationship": "Limited Partner",
+      "commitment_date": "2018-01-10",
+      "commitment_amount": 75000000,
+      "status": "active",
+      "description": "LP in Fund I and Fund II, considering Fund III commitment"
+    },
+    {
+      "id": "REL004",
+      "from_account_id": "ACC005",
+      "to_account_id": "ACC001",
+      "type": "advisor",
+      "relationship": "Service Provider",
+      "start_date": "2019-06-01",
+      "status": "active",
+      "description": "Provides valuation and financial advisory services"
+    },
+    {
+      "id": "REL005",
+      "from_account_id": "ACC002",
+      "to_account_id": "ACC004",
+      "type": "partner",
+      "relationship": "Technology Partner",
+      "partnership_date": "2023-09-01",
+      "status": "active",
+      "description": "Integration partnership for healthcare analytics"
+    },
+    {
+      "id": "REL006",
+      "from_account_id": "ACC001",
+      "to_account_id": "ACC005",
+      "relationship": "Client",
+      "type": "advisor",
+      "start_date": "2019-06-01",
+      "status": "active",
+      "description": "Regular consulting engagement for portfolio management"
+    }
+  ]
+}
+

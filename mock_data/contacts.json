@@ -1,0 +1,89 @@
+{
+  "contacts": [
+    {
+      "id": "CNT001",
+      "account_id": "ACC001",
+      "name": "Sarah Johnson",
+      "title": "Managing Partner",
+      "email": "sarah.johnson@techventures.example.com",
+      "phone": "+1-415-555-0101",
+      "linkedin": "https://linkedin.com/in/sarahjohnson",
+      "role": "Decision Maker",
+      "status": "active",
+      "last_contact": "2024-11-10"
+    },
+    {
+      "id": "CNT002",
+      "account_id": "ACC001",
+      "name": "Michael Chen",
+      "title": "Investment Director",
+      "email": "michael.chen@techventures.example.com",
+      "phone": "+1-415-555-0102",
+      "linkedin": "https://linkedin.com/in/michaelchen",
+      "role": "Analyst",
+      "status": "active",
+      "last_contact": "2024-11-08"
+    },
+    {
+      "id": "CNT003",
+      "account_id": "ACC002",
+      "name": "Emily Rodriguez",
+      "title": "CEO & Founder",
+      "email": "emily@innovatecorp.example.com",
+      "phone": "+1-617-555-0201",
+      "linkedin": "https://linkedin.com/in/emilyrodriguez",
+      "role": "Executive",
+      "status": "active",
+      "last_contact": "2024-11-08"
+    },
+    {
+      "id": "CNT004",
+      "account_id": "ACC002",
+      "name": "David Park",
+      "title": "CTO",
+      "email": "david@innovatecorp.example.com",
+      "phone": "+1-617-555-0202",
+      "linkedin": "https://linkedin.com/in/davidpark",
+      "role": "Executive",
+      "status": "active",
+      "last_contact": "2024-11-07"
+    },
+    {
+      "id": "CNT005",
+      "account_id": "ACC003",
+      "name": "Robert Williams",
+      "title": "Portfolio Manager",
+      "email": "rwilliams@globalinvest.example.com",
+      "phone": "+1-212-555-0301",
+      "linkedin": "https://linkedin.com/in/robertwilliams",
+      "role": "Decision Maker",
+      "status": "active",
+      "last_contact": "2024-11-12"
+    },
+    {
+      "id": "CNT006",
+      "account_id": "ACC004",
+      "name": "Jennifer Lee",
+      "title": "CEO",
+      "email": "jennifer@healthtech.example.com",
+      "phone": "+1-512-555-0401",
+      "linkedin": "https://linkedin.com/in/jenniferlee",
+      "role": "Executive",
+      "status": "active",
+      "last_contact": "2024-11-09"
+    },
+    {
+      "id": "CNT007",
+      "account_id": "ACC005",
+      "name": "Thomas Anderson",
+      "title": "Principal Consultant",
+      "email": "tanderson@strategicadvisors.example.com",
+      "phone": "+1-312-555-0501",
+      "linkedin": "https://linkedin.com/in/thomasanderson",
+      "role": "Advisor",
+      "status": "active",
+      "last_contact": "2024-11-05"
+    }
+  ]
+}
+
